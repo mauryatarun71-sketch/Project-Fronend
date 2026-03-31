@@ -1,0 +1,30 @@
+.backgroun{
+    background: linear-gradient(45deg,rgb(219, 153, 219),rgb(194, 181, 240),rgb(241, 160, 241)) ;
+}
+.background1{
+    background: linear-gradient(to right ,rgb(140, 192, 212),rgb(132, 235, 146),rgb(56, 53, 230))  ;
+}
+
+h1{
+    background: linear-gradient(to right ,rgb(140, 192, 212),rgb(132, 235, 146),rgb(56, 53, 230)) ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.nav{
+    background: linear-gradient(to right ,rgb(140, 192, 212),rgb(132, 235, 146),rgb(56, 53, 230)) ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+h5{
+    background: linear-gradient(to right ,rgb(140, 192, 212),rgb(132, 235, 146),rgb(56, 53, 230))  ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.inp{
+    background: transparent;
+    
+    backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+
